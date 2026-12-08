@@ -1,9 +1,10 @@
 class Solution {
+    using ll= long long;
 public:
     int minimumAverageDifference(vector<int>& nums) {
         int ans=0;
-        long long pre=0;
-        long long suf=0;
+        ll pre=0;
+        ll suf=0;
         int best=INT_MAX;
         int n=nums.size();
 
@@ -15,8 +16,8 @@ public:
             pre+=nums[i];
             suf-=nums[i];
 
-            long long left=pre/(i+1);
-            long long right=0;
+            ll left=pre/(i+1);
+            ll right=0;
             if(i!=n-1)
             right=suf/(n-i-1);
 
